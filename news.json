@@ -1,7 +1,7 @@
 {
-    "versionCode":  1,
-    "versionName":  "1.0",
-    "apkUrl":  "https://github.com/instasave-app/InstaSave-releases/releases/download/v1.0/InstaSave-1.0.apk",
-    "notes":  "Collection bug fixed.",
-    "message":  "First update push."
+    "versionCode":  2,
+    "versionName":  "2027.01.01",
+    "apkUrl":  "https://github.com/instasave-app/InstaSave-releases/releases/download/v2027.01.01/InstaSave-2027.01.01.apk",
+    "notes":  "New Update - Test",
+    "message":  "Happy New Year"
 }

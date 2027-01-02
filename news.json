@@ -1,7 +1,7 @@
 {
-    "versionCode":  3,
-    "versionName":  "2027.01.02.2",
-    "apkUrl":  "https://github.com/instasave-app/InstaSave-releases/releases/download/v2027.01.02.2/InstaSave-2027.01.02.2.apk",
-    "notes":  "Pick slides from multiple links at once, smarter audio button, and fixes for the copied-link card",
-    "message":  "2027.01.03 (3)"
+    "versionCode":  4,
+    "versionName":  "2027.01.03",
+    "apkUrl":  "https://github.com/instasave-app/InstaSave-releases/releases/download/v2027.01.03/InstaSave-2027.01.03.apk",
+    "notes":  "Your Instagram login is now stored encrypted",
+    "message":  "Smaller and faster updates"
 }
